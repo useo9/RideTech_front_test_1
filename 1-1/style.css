@@ -1,1 +1,21 @@
 /* ここに記載 */
+h1{
+    color: blue;
+}
+
+p{
+   color: darkgrey;
+}
+
+.box p>a{
+   text-decoration: none;
+}
+
+.box p>a:hover{
+   color: orange;  
+}
+
+img{
+   width: 200px;
+   height: auto;
+}

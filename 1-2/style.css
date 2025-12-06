@@ -1,1 +1,32 @@
 /* ここに記載 */
+body{
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-size: 16px ;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    color: white;
+    background-color: #222;
+    margin: 0;
+    padding: 1.5rem;
+
+}
+
+section{
+    background-color: #f9f9f9;
+    border: solid 1px darkgrey;
+    margin: 2rem ;
+    padding: 1.5rem;
+}
+
+footer{
+    text-align: center;
+    color: white;
+    background-color: #222;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
